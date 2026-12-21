@@ -1,2 +1,14 @@
 # NishIsHere
-Weekly Newsletter featuring Tech, Creator Economy, Pop Culture &amp; Business
+
+A weekly newsletter featuring tech, the creator economy, pop culture, and business.
+
+🌐 **Website:** [nishishere.com](https://nishishere.com)
+
+This repository tracks public changes on the site — new and updated posts and pages, with links, in [CHANGELOG.md](CHANGELOG.md). A daily snapshot of the site's public content lives in [snapshot.json](snapshot.json).
+
+## Follow Nishat
+
+- Blog: [nishat.blog](https://nishat.blog)
+- X: [@rednishat](https://x.com/rednishat)
+- LinkedIn: [Nishat Shahriyar](https://www.linkedin.com/in/nishatshahriyar/)
+- Bluesky: [@rednishat.bsky.social](https://bsky.app/profile/rednishat.bsky.social)
