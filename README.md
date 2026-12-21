@@ -8,7 +8,7 @@ This repository tracks public changes on the site — new and updated posts and 
 
 ## Follow Weekly NishIsHere
 
-- Blog: [nishishere.com](https://nishatishere.com)
+- Blog: [nishishere.com](https://nishishere.com)
 - X: [@curiousnish](https://x.com/curiousnish)
 - LinkedIn: [Weekly NishIsHere](https://www.linkedin.com/company/weekly-nishishere/)
 - Bluesky: [nishishere.com](https://bsky.app/profile/nishishere.com)
