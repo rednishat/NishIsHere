@@ -1,0 +1,699 @@
+{
+  "description": "A Newsletter on Tech, Creator Economy, Pop Culture &amp; Finance",
+  "name": "Weekly NishIsHere",
+  "pages": [
+    {
+      "date": "2026-04-04T14:15:59",
+      "modified": "2026-04-04T20:22:02",
+      "slug": "start-here",
+      "title": "Subscribe to NishIsHere!"
+    },
+    {
+      "date": "2026-04-04T14:20:42",
+      "modified": "2026-04-04T20:22:09",
+      "slug": "subscribe",
+      "title": "Subscribe to Weekly NishIsHere"
+    },
+    {
+      "date": "2024-12-29T19:46:10",
+      "modified": "2026-04-04T14:18:20",
+      "slug": "weekly-nishishere",
+      "title": "Subscribe!"
+    }
+  ],
+  "posts": [
+    {
+      "date": "2022-01-08T13:42:58",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "2022-weekly-nishishere-issue-29",
+      "title": "2022 &#124; Weekly NishIsHere! &#8211; Issue #29"
+    },
+    {
+      "date": "2022-07-31T10:09:46",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "2nd-season-weekly-nishishere-issue-46",
+      "title": "2nd Season &#124; Weekly NishIsHere! &#8211; Issue #46"
+    },
+    {
+      "date": "2026-04-26T12:46:09",
+      "modified": "2026-04-26T12:48:27",
+      "slug": "64-years-without-a-wink-of-sleep-weekly-nishishere-issue-95",
+      "title": "64 Years Without a Wink of Sleep? 😳| Weekly NishIsHere &#8211; Issue 95"
+    },
+    {
+      "date": "2022-08-04T14:53:18",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "accept-this-truth-weekly-nishishere-issue-47",
+      "title": "Accept this TRUTH &#124; Weekly NishIsHere! &#8211; Issue #47"
+    },
+    {
+      "date": "2022-10-19T18:31:51",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "ai-revolution-weekly-nishishere-issue-61",
+      "title": "AI Revolution &#124; Weekly NishIsHere! &#8211; Issue #61"
+    },
+    {
+      "date": "2026-03-22T20:04:41",
+      "modified": "2026-03-22T20:04:43",
+      "slug": "ai-war-and-kung-fu-hustle-weekly-nishishere-issue-92",
+      "title": "AI, War, and Kung Fu Hustle 🎬 | Weekly NishIsHere &#8211; Issue 92"
+    },
+    {
+      "date": "2026-07-26T18:39:39",
+      "modified": "2026-07-26T18:40:05",
+      "slug": "are-you-burning-enough-weekly-nishishere-issue-104",
+      "title": "Are You Burning Enough? 🔥| Weekly NishIsHere &#8211; Issue 104"
+    },
+    {
+      "date": "2025-03-02T21:46:29",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "are-you-climbing-the-wrong-mountain-weekly-nishishere-issue-71",
+      "title": "Are You Climbing the Wrong Mountain? &#124; Weekly NishIsHere &#8211; Issue #71"
+    },
+    {
+      "date": "2026-12-02T17:37:24",
+      "modified": "2026-12-02T17:37:27",
+      "slug": "are-you-creating-or-just-consuming-weekly-nishishere-issue-111",
+      "title": "Are You Creating or Just Consuming? | Weekly NishIsHere &#8211; Issue 111"
+    },
+    {
+      "date": "2025-03-12T22:43:59",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "are-you-food-independent-is-jackie-chan-even-human-weekly-nishishere-issue-72",
+      "title": "Are You Food-independent? Is Jackie Chan even Human? &#124; Weekly NishIsHere &#8211; Issue 72"
+    },
+    {
+      "date": "2022-01-20T12:38:06",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "be-a-creator-now-weekly-nishishere-issue-31",
+      "title": "Be A Creator Now! &#124; Weekly NishIsHere! &#8211; Issue #31"
+    },
+    {
+      "date": "2024-06-17T17:59:27",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "be-an-absolute-monster-weekly-nishishere-issue-68",
+      "title": "Be An Absolute Monster! &#124; Weekly NishIsHere &#8211; Issue #68"
+    },
+    {
+      "date": "2022-08-18T16:17:53",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "be-comfortable-with-being-disliked-weekly-nishishere-issue-48",
+      "title": "Be Comfortable with Being Disliked &#124; Weekly NishIsHere! &#8211; Issue #48"
+    },
+    {
+      "date": "2023-01-29T18:17:46",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "big-news-weekly-nishishere-issue-62",
+      "title": "Big News &#124; Weekly NishIsHere! &#8211; Issue #62"
+    },
+    {
+      "date": "2022-09-17T17:48:52",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "billionaires-weekly-nishishere-issue-58",
+      "title": "Billionaires &#124; Weekly NishIsHere! &#8211; Issue #58"
+    },
+    {
+      "date": "2022-04-21T21:05:55",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "booktalk-miss-excel-lady-thor-weekly-nishishere-issue-42",
+      "title": "BookTalk, Miss Excel &amp; Lady Thor! &#124; Weekly NishIsHere! &#8211; Issue #42"
+    },
+    {
+      "date": "2026-10-11T17:31:02",
+      "modified": "2026-10-11T17:31:15",
+      "slug": "build-a-life-you-dont-need-to-escape-from-weekly-nishishere-issue-109",
+      "title": "Build a Life You Don&#8217;t Need to Escape From 🌴| Weekly NishIsHere &#8211; Issue 109"
+    },
+    {
+      "date": "2026-06-16T18:07:08",
+      "modified": "2026-06-26T12:49:42",
+      "slug": "build-a-personal-monopoly-weekly-nishishere-issue-101",
+      "title": "Build a Personal Monopoly 📈| Weekly NishIsHere &#8211; Issue 101"
+    },
+    {
+      "date": "2021-11-18T18:30:24",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "constitutiondao-weekly-nishishere-issue-24",
+      "title": "ConstitutionDAO &#124; Weekly NishIsHere! &#8211; Issue #24"
+    },
+    {
+      "date": "2024-05-26T10:07:53",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "creativity-unlocked-weekly-nishishere-issue-65",
+      "title": "Creativity Unlocked &#124; Weekly NishIsHere! &#8211; Issue #65"
+    },
+    {
+      "date": "2022-01-15T13:53:28",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "creators-power-weekly-nishishere-issue-30",
+      "title": "Creators Power &#124; Weekly NishIsHere! &#8211; Issue #30"
+    },
+    {
+      "date": "2021-12-02T12:56:08",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "cyber-truck-for-kids-weekly-nishishere-issue-26",
+      "title": "Cyber Truck For Kids? Weekly NishIsHere! &#8211; Issue #26"
+    },
+    {
+      "date": "2025-10-05T16:02:37",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "death-of-the-follower-weekly-nishishere-issue-74",
+      "title": "Death of the Follower &#124; Weekly NishIsHere &#8211; Issue 74"
+    },
+    {
+      "date": "2026-04-05T16:34:38",
+      "modified": "2026-04-07T12:50:24",
+      "slug": "earth-is-beautiful-weekly-nishishere-issue-93",
+      "title": "EARTH is Beautiful | Weekly NishIsHere &#8211; Issue 93"
+    },
+    {
+      "date": "2022-03-15T16:19:30",
+      "modified": "2025-12-23T20:16:49",
+      "slug": "elon-musk-vs-putin-weekly-nishishere-issue-38",
+      "title": "Elon Musk VS Putin &#124; Weekly NishIsHere! &#8211; Issue #38"
+    },
+    {
+      "date": "2022-04-16T21:17:38",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "elon-musk-vs-twitter-weekly-nishishere-issue-41",
+      "title": "Elon Musk VS Twitter &#124; Weekly NishIsHere! &#8211; Issue #41"
+    },
+    {
+      "date": "2025-11-26T19:45:58",
+      "modified": "2025-12-23T20:16:27",
+      "slug": "enigma-weekly-nishishere-issue-80",
+      "title": "Enigma &#124; Weekly NishIsHere &#8211; Issue 80"
+    },
+    {
+      "date": "2025-09-29T19:12:22",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "escape-mediocrity-weekly-nishishere-issue-73",
+      "title": "Escape Mediocrity &#124; Weekly NishIsHere &#8211; Issue 73"
+    },
+    {
+      "date": "2024-12-30T16:04:30",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "extreme-discipline-inside-bagdad-jimmy-carter-weekly-nishishere-issue-70",
+      "title": "Extreme Discipline, Inside Bagdad &amp; Jimmy Carter &#124; Weekly NishIsHere &#8211; Issue #70"
+    },
+    {
+      "date": "2022-09-07T14:55:26",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "fall-of-bill-gates-weekly-nishishere-issue-55",
+      "title": "Fall of Bill Gates &#124; Weekly NishIsHere! &#8211; Issue #55"
+    },
+    {
+      "date": "2023-06-23T23:40:55",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "fatherhood-weekly-nishishere-issue-63",
+      "title": "Fatherhood &#124; Weekly NishIsHere! &#8211; Issue #63"
+    },
+    {
+      "date": "2022-02-05T10:17:10",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "feastables-weekly-nishishere-issue-33",
+      "title": "Feastables &#124; Weekly NishIsHere! &#8211; Issue #33"
+    },
+    {
+      "date": "2022-05-06T15:12:18",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "future-billionaire-youtubers-twitter-predictions-jared-leto-weekly-nishishere-issue-44",
+      "title": "Future Billionaire YouTubers, Twitter Predictions &amp; Jared Leto &#124; Weekly NishIsHere! &#8211; Issue #44"
+    },
+    {
+      "date": "2022-03-31T16:06:51",
+      "modified": "2025-12-23T20:16:49",
+      "slug": "gen-zs-leaving-old-social-media-weekly-nishishere-issue-40",
+      "title": "Gen Z&#039;s Leaving Old Social Media &#124; Weekly NishIsHere! &#8211; Issue #40"
+    },
+    {
+      "date": "2024-07-09T17:20:17",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "gladiator-weekly-nishishere-issue-69",
+      "title": "Gladiator &#124; Weekly NishIsHere &#8211; Issue #69"
+    },
+    {
+      "date": "2025-11-12T16:24:39",
+      "modified": "2025-12-23T20:16:27",
+      "slug": "great-bets-weekly-nishishere-issue-78",
+      "title": "Great Bets &#124; Weekly NishIsHere &#8211; Issue 78"
+    },
+    {
+      "date": "2022-01-27T18:12:16",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "grind-longterm-weekly-nishishere-issue-32",
+      "title": "Grind Longterm &#124; Weekly NishIsHere! &#8211; Issue #32"
+    },
+    {
+      "date": "2022-08-24T16:01:38",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "half-century-weekly-nishishere-issue-50",
+      "title": "Half-Century! &#124; Weekly NishIsHere! &#8211; Issue #50"
+    },
+    {
+      "date": "2021-11-25T19:32:36",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "happy-thanksgiving-%e2%9d%a4%e2%9d%a4%e2%9d%a4-weekly-nishishere-issue-25",
+      "title": "Happy Thanksgiving ❤❤❤ Weekly NishIsHere! &#8211; Issue #25"
+    },
+    {
+      "date": "2022-05-23T14:55:50",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "honest-news-man-weekly-nishishere-issue-45",
+      "title": "Honest News Man &#124; Weekly NishIsHere! &#8211; Issue #45"
+    },
+    {
+      "date": "2026-04-15T18:10:18",
+      "modified": "2026-04-15T18:10:24",
+      "slug": "how-to-escape-the-matrix-weekly-nishishere-issue-94",
+      "title": "How to Escape the Matrix | Weekly NishIsHere &#8211; Issue 94"
+    },
+    {
+      "date": "2024-06-10T20:37:50",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "how-to-generate-more-luck-weekly-nishishere-issue-67",
+      "title": "How to Generate More Luck? &#124; Weekly NishIsHere &#8211; Issue #67"
+    },
+    {
+      "date": "2026-05-19T16:24:59",
+      "modified": "2026-05-19T16:25:28",
+      "slug": "how-to-get-ahead-of-99-of-people-weekly-nishishere-issue-97",
+      "title": "How to Get Ahead of 99% of People 📈| Weekly NishIsHere &#8211; Issue 97"
+    },
+    {
+      "date": "2026-02-10T20:05:48",
+      "modified": "2026-02-10T20:05:49",
+      "slug": "inside-iran-brand-mind-games-why-nicolas-cage-cant-quit-weekly-nishishere-issue-86",
+      "title": "Inside Iran, Brand Mind Games &amp; Why Nicolas Cage Can’t Quit | Weekly NishIsHere &#8211; Issue 86"
+    },
+    {
+      "date": "2022-08-28T17:02:50",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "its-elon-musks-world-weekly-nishishere-special-issue-01",
+      "title": "It&#039;s Elon Musk&#039;s World &#124; Weekly NishIsHere! &#8211; Special Issue #01"
+    },
+    {
+      "date": "2022-08-21T12:50:24",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "life-is-hard-embrace-it-weekly-nishishere-issue-49",
+      "title": "Life is HARD, Embrace it &#124; Weekly NishIsHere! &#8211; Issue #49"
+    },
+    {
+      "date": "2026-01-05T19:33:02",
+      "modified": "2026-01-18T19:38:07",
+      "slug": "life-navigated-weekly-nishishere-issue-82",
+      "title": "Life, Navigated | Weekly NishIsHere &#8211; Issue 82"
+    },
+    {
+      "date": "2022-03-12T17:11:00",
+      "modified": "2025-12-23T20:16:49",
+      "slug": "mark-zuckerberg-weekly-nishishere-issue-37",
+      "title": "Mark Zuckerberg &#124; Weekly NishIsHere! &#8211; Issue #37"
+    },
+    {
+      "date": "2022-09-19T15:59:03",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "marriage-weekly-nishishere-issue-59",
+      "title": "Marriage &#124; Weekly NishIsHere! &#8211; Issue #59"
+    },
+    {
+      "date": "2025-11-17T14:15:39",
+      "modified": "2025-12-23T20:16:27",
+      "slug": "mind-over-matter-weekly-nishishere-issue-79",
+      "title": "Mind Over Matter &#124; Weekly NishIsHere &#8211; Issue 79"
+    },
+    {
+      "date": "2022-09-29T18:05:32",
+      "modified": "2025-12-23T20:16:38",
+      "slug": "mona-lisa-weekly-nishishere-issue-60",
+      "title": "Mona Lisa &#124; Weekly NishIsHere! &#8211; Issue #60"
+    },
+    {
+      "date": "2022-02-16T18:44:09",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "nft-is-the-new-internet-weekly-nishishere-issue-34",
+      "title": "NFT is the new INTERNET &#124; Weekly NishIsHere! &#8211; Issue #34"
+    },
+    {
+      "date": "2025-12-29T17:31:47",
+      "modified": "2025-12-30T17:32:06",
+      "slug": "no-matter-what-weekly-nishishere-issue-81",
+      "title": "No Matter What | Weekly NishIsHere &#8211; Issue 81"
+    },
+    {
+      "date": "2026-01-26T19:05:58",
+      "modified": "2026-01-26T19:05:59",
+      "slug": "no-one-is-coming-to-save-you-weekly",
+      "title": "No One Is Coming to Save You | Weekly NishIsHere &#8211; Issue 84"
+    },
+    {
+      "date": "2025-11-03T17:39:15",
+      "modified": "2025-12-23T20:16:27",
+      "slug": "one-breath-around-the-world-weekly-nishishere-issue-77",
+      "title": "One Breath Around the World &#124; Weekly NishIsHere &#8211; Issue 77"
+    },
+    {
+      "date": "2026-03-08T20:28:33",
+      "modified": "2026-03-08T20:28:35",
+      "slug": "one-man-empire-steve-jobs-secret-habit-the-creator-ai-beating-chatgpt-weekly-nishishere-issue-90",
+      "title": "One-Man Empire, Steve Jobs’ Secret Habit &amp; The Creator AI Beating ChatGPT | Weekly NishIsHere &#8211; Issue 90"
+    },
+    {
+      "date": "2022-09-09T19:58:00",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "one-person-business-weekly-nishishere-issue-56",
+      "title": "One Person Business &#124; Weekly NishIsHere! &#8211; Issue #56"
+    },
+    {
+      "date": "2026-02-01T17:47:40",
+      "modified": "2026-02-01T17:47:41",
+      "slug": "power-of-boundaries-weekly-nishishere-issue-85",
+      "title": "Power of Boundaries | Weekly NishIsHere &#8211; Issue 85"
+    },
+    {
+      "date": "2024-06-02T18:17:03",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "power-to-you-weekly-nishishere-issue-66",
+      "title": "Power to You! &#124; Weekly NishIsHere &#8211; Issue #66"
+    },
+    {
+      "date": "2022-04-30T21:41:14",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "power-weekly-nishishere-issue-43",
+      "title": "Power &#124; Weekly NishIsHere! &#8211; Issue #43"
+    },
+    {
+      "date": "2022-08-31T17:21:32",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "princess-diana-weekly-nishishere-issue-53",
+      "title": "Princess Diana &#124; Weekly NishIsHere! &#8211; Issue #53"
+    },
+    {
+      "date": "2026-08-24T18:54:23",
+      "modified": "2026-08-24T18:54:23",
+      "slug": "prisoner-no-more-weekly-nishishere-issue-106",
+      "title": "Prisoner No More 🔓| Weekly NishIsHere &#8211; Issue 106"
+    },
+    {
+      "date": "2025-10-23T13:22:38",
+      "modified": "2025-12-23T20:16:27",
+      "slug": "redemption-weekly-nishishere-issue-76",
+      "title": "Redemption &#124; Weekly NishIsHere &#8211; Issue 76"
+    },
+    {
+      "date": "2026-02-15T18:32:15",
+      "modified": "2026-02-15T18:32:16",
+      "slug": "taylor-swift-ai-clones-and-the-truth-about-family-weekly-nishishere-issue-87",
+      "title": "Taylor Swift, AI Clones, and the Truth About Family | Weekly NishIsHere &#8211; Issue 87"
+    },
+    {
+      "date": "2026-06-01T12:18:39",
+      "modified": "2026-06-01T12:18:40",
+      "slug": "the-3-levels-of-wealth-and-why-most-people-miss-it-weekly-nishishere-issue-99",
+      "title": "The 3 Levels of Wealth (And Why Most People Miss It) 💰| Weekly NishIsHere &#8211; Issue 99"
+    },
+    {
+      "date": "2026-02-22T20:39:10",
+      "modified": "2026-02-22T20:39:13",
+      "slug": "the-big-lie-about-competition-youtubes-internet-dominance-caterpillars-weekly-nishishere-issue-88",
+      "title": "The Big Lie About Competition, YouTube&#8217;s Internet Dominance &amp; Caterpillars | Weekly NishIsHere &#8211; Issue 88"
+    },
+    {
+      "date": "2026-07-13T18:48:31",
+      "modified": "2026-07-13T18:52:46",
+      "slug": "the-dark-side-of-viral-success-weekly-nishishere-issue-103",
+      "title": "The Dark Side of Viral Success 🐦| Weekly NishIsHere &#8211; Issue 103"
+    },
+    {
+      "date": "2026-03-15T16:30:13",
+      "modified": "2026-03-15T16:34:35",
+      "slug": "the-history-of-the-world-according-to-rats-weekly-nishishere-issue-91",
+      "title": "The History of the World (According to Rats) 🐀 | Weekly NishIsHere &#8211; Issue 91"
+    },
+    {
+      "date": "2026-03-04T19:33:33",
+      "modified": "2026-03-04T19:33:35",
+      "slug": "the-internet-isnt-dead-youre-just-looking-in-the-wrong-place-weekly-nishishere-issue-89",
+      "title": "The Internet isn&#8217;t Dead (You’re Just Looking in the Wrong Place) | Weekly NishIsHere &#8211; Issue 89"
+    },
+    {
+      "date": "2026-09-06T18:08:28",
+      "modified": "2026-09-06T18:08:39",
+      "slug": "the-last-honest-movie-star-weekly-nishishere-issue-107",
+      "title": "The Last Honest Movie Star 🎬| Weekly NishIsHere &#8211; Issue 107"
+    },
+    {
+      "date": "2026-05-25T17:28:02",
+      "modified": "2026-05-25T17:28:45",
+      "slug": "the-underrated-money-skill-in-2026-weekly-nishishere-issue-98",
+      "title": "The Underrated Money Skill in 2026 🧠| Weekly NishIsHere &#8211; Issue 98"
+    },
+    {
+      "date": "2026-06-07T18:02:22",
+      "modified": "2026-06-07T18:02:24",
+      "slug": "the-wildest-robbery-of-the-21st-century-weekly-nishishere-issue-100",
+      "title": "The Wildest Robbery of the 21st Century | Weekly NishIsHere &#8211; Issue 100"
+    },
+    {
+      "date": "2022-09-04T18:10:17",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "the-woman-behind-spacex-weekly-nishishere-issue-54",
+      "title": "The Woman Behind SpaceX &#124; Weekly NishIsHere! &#8211; Issue #54"
+    },
+    {
+      "date": "2022-09-13T15:44:55",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "this-new-ai-is-free-weekly-nishishere-issue-57",
+      "title": "This New AI is FREE! &#124; Weekly NishIsHere! &#8211; Issue #57"
+    },
+    {
+      "date": "2023-07-09T18:05:48",
+      "modified": "2025-12-23T20:16:28",
+      "slug": "threads-vs-twitter-weekly-nishishere-issue-64",
+      "title": "Threads VS Twitter &#124; Weekly NishIsHere! &#8211; Issue #64"
+    },
+    {
+      "date": "2021-12-14T13:41:25",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "times-2021-person-of-the-year-weekly-nishishere-issue-27",
+      "title": "TIME&#039;s 2021 person of the year &#124; Weekly NishIsHere! &#8211; Issue #27"
+    },
+    {
+      "date": "2021-07-09T15:50:03",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "tragedy-weekly-nishishere-issue-7",
+      "title": "Tragedy &#124; Weekly NishIsHere! &#8211; Issue #7"
+    },
+    {
+      "date": "2026-01-12T19:39:00",
+      "modified": "2026-01-18T19:43:49",
+      "slug": "trust-your-gut-weekly-nishishere-83",
+      "title": "Trust Your Gut | Weekly NishIsHere &#8211; Issue 83"
+    },
+    {
+      "date": "2022-08-27T14:40:48",
+      "modified": "2025-12-23T20:16:39",
+      "slug": "valhalla-weekly-nishishere-issue-51",
+      "title": "Valhalla &#124; Weekly NishIsHere! &#8211; Issue #51"
+    },
+    {
+      "date": "2022-03-25T16:28:36",
+      "modified": "2025-12-23T20:16:49",
+      "slug": "vitalik-vs-bored-ape-weekly-nishishere-issue-39",
+      "title": "Vitalik VS Bored Ape &#124; Weekly NishIsHere! &#8211; Issue #39"
+    },
+    {
+      "date": "2026-09-13T18:50:24",
+      "modified": "2026-09-13T18:50:38",
+      "slug": "waking-up-every-day-is-a-privilege-weekly-nishishere-issue-108",
+      "title": "Waking Up Every Day is a Privilege 🌅 | Weekly NishIsHere &#8211; Issue 108"
+    },
+    {
+      "date": "2022-02-24T19:39:28",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "web-3-is-fffffun-weekly-nishishere-issue-36",
+      "title": "Web 3 is Fffffun &#124; Weekly NishIsHere! &#8211; Issue #36"
+    },
+    {
+      "date": "2021-08-03T02:00:59",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-10",
+      "title": "Weekly NishIsHere! &#8211; Issue #10"
+    },
+    {
+      "date": "2021-08-09T14:40:18",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-11",
+      "title": "Weekly NishIsHere! &#8211; Issue #11"
+    },
+    {
+      "date": "2021-08-17T17:18:04",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-12",
+      "title": "Weekly NishIsHere! &#8211; Issue #12"
+    },
+    {
+      "date": "2021-08-23T15:54:47",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-13",
+      "title": "Weekly NishIsHere! &#8211; Issue #13"
+    },
+    {
+      "date": "2021-09-08T17:38:53",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-14",
+      "title": "Weekly NishIsHere! &#8211; Issue #14"
+    },
+    {
+      "date": "2021-09-13T13:19:29",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-15",
+      "title": "Weekly NishIsHere! &#8211; Issue #15"
+    },
+    {
+      "date": "2021-09-20T16:59:51",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-16",
+      "title": "Weekly NishIsHere! &#8211; Issue #16"
+    },
+    {
+      "date": "2021-09-27T18:50:01",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-17",
+      "title": "Weekly NishIsHere! &#8211; Issue #17"
+    },
+    {
+      "date": "2021-10-07T19:06:00",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-18",
+      "title": "Weekly NishIsHere! &#8211; Issue #18"
+    },
+    {
+      "date": "2021-10-14T17:25:09",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-19",
+      "title": "Weekly NishIsHere! &#8211; Issue #19"
+    },
+    {
+      "date": "2021-06-02T14:02:48",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-2",
+      "title": "Weekly NishIsHere! &#8211; Issue #2"
+    },
+    {
+      "date": "2021-10-21T14:18:23",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-20",
+      "title": "Weekly NishIsHere! &#8211; Issue #20"
+    },
+    {
+      "date": "2021-10-30T12:55:10",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "weekly-nishishere-issue-21",
+      "title": "Weekly NishIsHere! &#8211; Issue #21"
+    },
+    {
+      "date": "2021-11-04T19:12:01",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "weekly-nishishere-issue-22",
+      "title": "Weekly NishIsHere! &#8211; Issue #22"
+    },
+    {
+      "date": "2021-11-11T19:45:09",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "weekly-nishishere-issue-23",
+      "title": "Weekly NishIsHere! &#8211; Issue #23"
+    },
+    {
+      "date": "2021-06-09T15:37:41",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-3",
+      "title": "Weekly NishIsHere! &#8211; Issue #3"
+    },
+    {
+      "date": "2021-06-17T20:17:47",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-4",
+      "title": "Weekly NishIsHere! &#8211; Issue #4"
+    },
+    {
+      "date": "2021-06-24T14:31:58",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-5",
+      "title": "Weekly NishIsHere! &#8211; Issue #5"
+    },
+    {
+      "date": "2021-07-01T19:14:16",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-6",
+      "title": "Weekly NishIsHere! &#8211; Issue #6"
+    },
+    {
+      "date": "2021-07-16T12:37:36",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-8",
+      "title": "Weekly NishIsHere! &#8211; Issue #8"
+    },
+    {
+      "date": "2021-07-26T14:00:05",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-issue-9",
+      "title": "Weekly NishIsHere! &#8211; Issue #9"
+    },
+    {
+      "date": "2021-05-26T14:00:07",
+      "modified": "2025-12-23T20:17:05",
+      "slug": "weekly-nishishere-newsletter-of-nishat-shahriyar-issue-1",
+      "title": "&quot;Weekly NishIsHere&quot; -newsletter of Nishat Shahriyar &#8211; Issue #1"
+    },
+    {
+      "date": "2026-11-09T20:02:21",
+      "modified": "2026-11-09T20:02:23",
+      "slug": "when-ai-knows-everything-what-should-humans-learn-weekly-nishishere-issue-110",
+      "title": "When AI Knows Everything, What Should Humans Learn? 🧠| Weekly NishIsHere &#8211; Issue 110"
+    },
+    {
+      "date": "2022-02-20T11:14:48",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "who-will-win-metaverse-weekly-nishishere-issue-35",
+      "title": "Who Will Win Metaverse? Weekly NishIsHere! &#8211; Issue #35"
+    },
+    {
+      "date": "2026-05-03T16:30:08",
+      "modified": "2026-05-19T16:20:54",
+      "slug": "why-americans-wont-dry-clothes-outside-weeklynishishere-issue-96",
+      "title": "Why Americans Won&#8217;t Dry Clothes Outside 🧺| Weekly NishIsHere &#8211; Issue 96"
+    },
+    {
+      "date": "2026-06-30T18:13:52",
+      "modified": "2026-06-30T18:13:55",
+      "slug": "why-everything-is-a-win-weekly-nishishere-issue-102",
+      "title": "Why Everything is a Win 📈| Weekly NishIsHere &#8211; Issue 102"
+    },
+    {
+      "date": "2025-10-13T19:50:44",
+      "modified": "2025-12-23T20:16:27",
+      "slug": "why-sora-is-terrifying-drew-barrymore-curse-the-art-of-money-laundering-weekly-nishishere-issue-75",
+      "title": "Why SORA is Terrifying, Drew Barrymore Curse &amp; The Art of Money Laundering &#124; Weekly NishIsHere &#8211; Issue 75"
+    },
+    {
+      "date": "2021-12-23T12:55:03",
+      "modified": "2025-12-23T20:16:50",
+      "slug": "wizards-are-back-weekly-nishishere-issue-28",
+      "title": "Wizards are Back! &#124; Weekly NishIsHere! &#8211; Issue #28"
+    },
+    {
+      "date": "2026-08-16T17:04:07",
+      "modified": "2026-08-16T17:04:18",
+      "slug": "you-can-just-do-things-weekly-nishishere-issue-105",
+      "title": "You Can Just Do Things! 🚀| Weekly NishIsHere &#8211; Issue 105"
+    }
+  ],
+  "site": "https://nishishere.com",
+  "sitemap_urls": [
+    "https://nishishere.com/wp-sitemap-posts-page-1.xml",
+    "https://nishishere.com/wp-sitemap-posts-post-1.xml",
+    "https://nishishere.com/wp-sitemap-taxonomies-category-1.xml",
+    "https://nishishere.com/wp-sitemap-users-1.xml"
+  ]
+}
